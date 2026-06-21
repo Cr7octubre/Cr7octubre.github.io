@@ -1,0 +1,10 @@
+{
+  "name": "Monitor de Seguridad de Escaleras",
+  "description": "Aplicación web de monitoreo de seguridad en tiempo real para escaleras que utiliza inteligencia artificial local en el navegador para detectar presencia humana y alertar en caso de intrusiones con alarma sonora.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
